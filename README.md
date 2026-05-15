@@ -1,6 +1,6 @@
 # 👨‍💻 Samuel Silva
 
-Me chamo Samuel Silva Santos, tenho 19 anos e sou natural do interior de Bahia. Atualmente, estou cursando Sistema de Informação no IFBA. Sou apaixonado por tecnologia e compartilho meu aprendizado, experiências e projetos através do meu LinkedIn, no perfil "[Samuel Silva](https://www.linkedin.com/in/samuelssti)", onde falo sobre desenvolvimento de projetos web e computação gráfica, aprendizado em programação e minha evolução na área de tecnologia.
+Me chamo Samuel Silva Santos, tenho 20 anos e sou natural do interior de Bahia. Atualmente, estou cursando Sistema de Informação no IFBA. Sou apaixonado por tecnologia e compartilho meu aprendizado, experiências e projetos através do meu LinkedIn, no perfil "[Samuel Silva](https://www.linkedin.com/in/samuelssti)", onde falo sobre desenvolvimento de projetos web e computação gráfica, aprendizado em programação e minha evolução na área de tecnologia.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/samuelssti">
@@ -62,6 +62,14 @@ Me chamo Samuel Silva Santos, tenho 19 anos e sou natural do interior de Bahia. 
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
 <img 
     align="left" 
